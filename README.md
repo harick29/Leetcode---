@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/harick29/Leetcode---/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/harick29/Leetcode---/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/harick29/Leetcode---/tree/master/0069-sqrtx) |
 | [0492-construct-the-rectangle](https://github.com/harick29/Leetcode---/tree/master/0492-construct-the-rectangle) |
 | [0628-maximum-product-of-three-numbers](https://github.com/harick29/Leetcode---/tree/master/0628-maximum-product-of-three-numbers) |
 ## Sorting
@@ -57,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/harick29/Leetcode---/tree/master/0005-longest-palindromic-substring) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/harick29/Leetcode---/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
